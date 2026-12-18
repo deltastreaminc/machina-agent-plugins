@@ -1,0 +1,11 @@
+{
+  "name": "deltastream-machina",
+  "version": "0.1.0",
+  "description": "Real-time triggers, live context tables, and continuous streaming SQL over Kafka, Kinesis, CDC, and databases with DeltaStream Machina.",
+  "mcpServers": {
+    "deltastream-machina": {
+      "httpUrl": "https://app.deltastream.io/mcp"
+    }
+  },
+  "contextFileName": "dev.kiro/INSTRUCTIONS.md"
+}

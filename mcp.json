@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deltastream-machina": {
+      "type": "streamable-http",
+      "url": "https://app.deltastream.io/mcp"
+    }
+  }
+}
