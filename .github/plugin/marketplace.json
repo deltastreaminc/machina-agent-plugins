@@ -1,0 +1,41 @@
+{
+  "name": "deltastream-machina",
+  "version": "0.1.0",
+  "description": "Official DeltaStream Machina plugin marketplace for GitHub Copilot.",
+  "owner": {
+    "name": "DeltaStream, Inc.",
+    "url": "https://deltastream.io",
+    "email": "support@deltastream.io"
+  },
+  "plugins": [
+    {
+      "name": "deltastream-machina",
+      "displayName": "DeltaStream Machina",
+      "version": "0.1.0",
+      "description": "Real-time triggers, live context tables, and continuous streaming SQL over Kafka, Kinesis, CDC, and databases with DeltaStream Machina.",
+      "source": "./",
+      "skills": "./skills",
+      "homepage": "https://app.deltastream.io",
+      "repository": "https://github.com/deltastreaminc/machina-agent-plugins",
+      "license": "Apache-2.0",
+      "keywords": [
+        "deltastream",
+        "deltastream-machina",
+        "streaming-sql",
+        "real-time-triggers",
+        "live-context",
+        "webhooks",
+        "kafka",
+        "cdc",
+        "flink",
+        "mcp"
+      ],
+      "mcpServers": {
+        "deltastream-machina": {
+          "type": "http",
+          "url": "https://app.deltastream.io/mcp"
+        }
+      }
+    }
+  ]
+}
